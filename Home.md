@@ -17,3 +17,16 @@ This is the first real iteration of using 3 GitHub Workflow files and one branch
 And of course, just the `main` branch.
 
 Due to the logic in each of the GitHub Workflow files, they all ran when I committed them, because the logic would run the YAML files on a `push`. 
+
+## The next steps I need to take
+
+### Make 2 new branches
+
+- staging
+- development
+
+### Make some branch rules for each branch
+
+- Make a branch rule for the `development` branch to run workflow-1.yml
+- Make a branch rule for the `staging` branch to run workflow-2.yml
+- Make a branch rule for the `production` branch to run workflow-3.yml
