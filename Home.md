@@ -7,7 +7,7 @@ There are going to be three environments:
 - staging
 - production
 
-## This is what I've learned with 3 GitHub Workflow files
+## This is what I've learned with 3 GitHub Workflow files and 1 branch
 
 This is the first real iteration of using 3 GitHub Workflow files and one branch. The 3 GitHub Workflow files are:
 - workflow-1.yml
@@ -15,3 +15,5 @@ This is the first real iteration of using 3 GitHub Workflow files and one branch
 - workflow-3.yml
 
 And of course, just the `main` branch.
+
+Due to the logic in each of the GitHub Workflow files, they all ran when I committed them, because the logic would run the YAML files on a `push`. 
