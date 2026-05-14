@@ -20,7 +20,7 @@ Due to the logic in each of the GitHub Workflow files, they all ran when I commi
 
 ## The next steps I need to take
 
-### Make 2 new branches
+### Make 2 new branches - DONE 
 
 - staging
 - development
