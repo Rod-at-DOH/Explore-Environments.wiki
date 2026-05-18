@@ -1,5 +1,7 @@
 # Welcome to the Explore-Environments wiki!
 
+This repo is so I can gain experience using GitHub Flow. Therefore, I will delete the two branches `staging` and `production`. The only long-lasting branch is `main`. All other branches will be short lived feature or bug branches.
+
 ## The environments that are created
 
 There are going to be three environments:
@@ -20,7 +22,7 @@ Due to the logic in each of the GitHub Workflow files, they all ran when I commi
 
 ## The next steps I need to take
 
-### Make 2 new branches - DONE 
+### Delete 2 new branches - DONE 
 
 - staging
 - development
