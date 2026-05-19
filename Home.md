@@ -22,7 +22,7 @@ Due to the logic in each of the GitHub Workflow files, they all ran when I commi
 
 ## The next steps I need to take
 
-### Delete 2 new branches - DONE 
+### Delete 2 branches - DONE 
 
 - staging
 - development
