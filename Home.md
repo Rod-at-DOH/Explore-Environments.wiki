@@ -33,6 +33,10 @@ Due to the logic in each of the GitHub Workflow files, they all ran when I commi
 - Make a branch rule for the `staging` branch to run workflow-2.yml
 - Make a branch rule for the `production` branch to run workflow-3.yml
 
+#### This is no longer needed
+
+Because this repo is now down to only one long-lived branch (`main`), these branch rules are irrelevant.
+
 ## How I've changed the Production environment
 
 I made it so that a reviewer is required. Since I am the only one with write permissions to the repo, I made myself the reviewer.
