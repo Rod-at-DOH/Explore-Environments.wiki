@@ -36,3 +36,18 @@ Due to the logic in each of the GitHub Workflow files, they all ran when I commi
 ## How I've changed the Production environment
 
 I made it so that a reviewer is required. Since I am the only one with write permissions to the repo, I made myself the reviewer.
+
+## Current configuration
+
+As of 6/11/2026 this repo has only two YAML files:
+
+- single-workflow-release.yml
+- single-workflow.yml
+
+### single-workflow.yml
+
+This workflow will launch two jobs, one to work with the Development environment, and the other to work with the Staging environment. They work fine but note that they both run. At someone's suggestion in the GitHub Action forum, I put in a `needs` for the staging-deploy step. However, it doesn't delay pausing the staging-deploy step. What I believe it does is make staging-deploy wait for development-deploy to run first, then staging-deploy runs. So, not bad, but note that both jobs run.
+
+### single-workflow-release.yml
+
+This GitHub workflow also works but note that it is triggered by creating a new Release in the GitHub.com web interface! It does not work by a PR being created. 
