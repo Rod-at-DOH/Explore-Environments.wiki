@@ -33,7 +33,7 @@ Due to the logic in each of the GitHub Workflow files, they all ran when I commi
 - Make a branch rule for the `staging` branch to run workflow-2.yml
 - Make a branch rule for the `production` branch to run workflow-3.yml
 
-#### This is no longer needed
+### This is no longer needed
 
 Because this repo is now down to only one long-lived branch (`main`), these branch rules are irrelevant.
 
